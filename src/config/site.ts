@@ -1,5 +1,6 @@
 // Encoded upstream origin avoids exposing literal portal URLs in visible copy or static HTML grep.
-const DEFAULT_ORIGIN_B64 = 'aHR0cHM6Ly9wb3J0YWwua2F1cGFuLnRlY2g=';
+//const DEFAULT_ORIGIN_B64 = 'aHR0cHM6Ly9wb3J0YWwua2F1cGFuLnRlY2g=';
+const DEFAULT_ORIGIN_B64 = 'https://github.com/silenchaynce/taksit-releases';
 
 function decodeDefaultOrigin(): string {
   try {
